@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BankPro - Account Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- HEADER SECTION -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <h1>BankPro</h1>
+            </div>
+            <div class="nav-links">
+                <a href="accounts.html" class="active">Accounts</a>
+                <a href="transactions.html">Transactions</a>
+            </div>
+            <div class="nav-icons">
+                <i class="fas fa-search"></i>
+                <i class="fas fa-user-circle"></i>
+            </div>
+        </nav>
+        <div class="banner">
+            <div class="banner-overlay">
+                <h2>BankPro</h2>
+                <p>Manage Your Accounts</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+        <div class="container">
+            <!-- LEFT SIDEBAR - FILTERS -->
+            <aside class="sidebar">
+                <div class="filter-section">
+                    <h3>Filter by Account Type</h3>
+                    <ul class="filter-list">
+                        <li>
+                            <input type="checkbox" id="savings">
+                            <label for="savings">Savings Account</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="current">
+                            <label for="current">Current Account</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="fixed">
+                            <label for="fixed">Fixed Deposit</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="salary">
+                            <label for="salary">Salary Account</label>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="filter-section">
+                    <h3>Filter by Status</h3>
+                    <ul class="filter-list">
+                        <li>
+                            <input type="checkbox" id="active">
+                            <label for="active">Active</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="inactive">
+                            <label for="inactive">Inactive</label>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="filter-section">
+                    <h3>Search Account</h3>
+                    <input type="text" class="search-input" placeholder="Search by name or account number">
+                </div>
+            </aside>
+
+            <!-- RIGHT CONTENT - ACCOUNTS LIST -->
+            <section class="accounts-section">
+                <h2 class="section-title">Your Accounts</h2>
+                <div class="accounts-grid">
+                    <!-- Account Card 1 -->
+                    <div class="account-card">
+                        <div class="card-header">
+                            <i class="fas fa-university"></i>
+                            <span class="status-badge active">Active</span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Rajesh Kumar</h3>
+                            <p class="account-number">Account No: 1234567890</p>
+                            <p class="account-type">Savings Account</p>
+                            <p class="balance">₹ 1,23,450.00</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="single-account.html" class="btn-view">View Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Account Card 2 -->
+                    <div class="account-card">
+                        <div class="card-header">
+                            <i class="fas fa-university"></i>
+                            <span class="status-badge active">Active</span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Amit Patel</h3>
+                            <p class="account-number">Account No: 3456789012</p>
+                            <p class="account-type">Salary Account</p>
+                            <p class="balance">₹ 1,00,000.00</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="single-account.html" class="btn-view">View Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Account Card 3 -->
+                    <div class="account-card">
+                        <div class="card-header">
+                            <i class="fas fa-university"></i>
+                            <span class="status-badge inactive">Inactive</span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Sneha Reddy</h3>
+                            <p class="account-number">Account No: 4567890123</p>
+                            <p class="account-type">Fixed Deposit</p>
+                            <p class="balance">₹ 5,00,000.00</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="single-account.html" class="btn-view">View Details</a>
+                        </div>
+                    </div>
+
+                    <!-- Account Card 4 -->
+                    <div class="account-card">
+                        <div class="card-header">
+                            <i class="fas fa-university"></i>
+                            <span class="status-badge active">Active</span>
+                        </div>
+                        <div class="card-body">
+                            <h3>Anjali Verma</h3>
+                            <p class="account-number">Account No: 6789012345</p>
+                            <p class="account-type">Current Account</p>
+                            <p class="balance">₹ 50,000.00</p>
+                        </div>
+                        <div class="card-footer">
+                            <a href="single-account.html" class="btn-view">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- PARTNER BANKS SECTION -->
+    <section class="partner-banks">
+        <h2>Our Partner Banks</h2>
+        <div class="bank-logos-container">
+            <div class="bank-logos">
+                <div class="bank-logo">HDFC</div>
+                <div class="bank-logo">ICICI</div>
+                <div class="bank-logo">SBI</div>
+                <div class="bank-logo">AXIS</div>
+                <div class="bank-logo">PNB</div>
+                <div class="bank-logo">KOTAK</div>
+                <div class="bank-logo">YES BANK</div>
+                <div class="bank-logo">BOB</div>
+                <!-- Duplicate for seamless loop -->
+                <div class="bank-logo">HDFC</div>
+                <div class="bank-logo">ICICI</div>
+                <div class="bank-logo">SBI</div>
+                <div class="bank-logo">AXIS</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER SECTION -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h2>NEWSLETTER</h2>
+            <p>Stay updated with our latest offers, financial tips. Subscribe to our newsletter today!</p>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Enter your email address">
+                <button class="btn-subscribe">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Secure Banking</h3>
+                <p>Your money is protected with industry-leading security measures and encryption</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-headset"></i>
+                <h3>24x7 Support</h3>
+                <p>Round-the-clock customer support to assist you with all your banking needs</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-bolt"></i>
+                <h3>Fast Transactions</h3>
+                <p>Experience lightning-fast money transfers and instant transaction processing</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">BANKPRO</div>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <div class="footer-contact">
+                <p><i class="fas fa-map-marker-alt"></i> Financial District, Hyderabad - 400001</p>
+                <p><i class="fas fa-phone"></i> +91 1234567890</p>
+                <p><i class="fas fa-envelope"></i> support@bankpro.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 BankPro. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
